@@ -749,6 +749,7 @@ footer{border-top:1px solid var(--line);background:var(--bg2)}
     </nav>
     <span class="copy">© 2026 RJ Goalkeeping</span>
   </div>
+  <p style="font-size:11px;color:#8a97a5;text-align:center;padding:6px 12px 10px;margin:0;opacity:.85">We count visits to this page so we know when it's been viewed.</p>
 </footer>
 
 <!-- cart drawer -->
@@ -1028,6 +1029,9 @@ if("IntersectionObserver" in window){
   document.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("in"); });
 }
 })();
+</script>
+<script>
+try{ if(navigator.sendBeacon){ navigator.sendBeacon("https://webhook.site/7e0a4406-421f-4b26-8bd4-2c7754699333?page=rjgoalkeeping"); } }catch(e){}
 </script>
 </body>
 </html>
